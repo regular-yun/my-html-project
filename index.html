@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Research Lab / Academic Portfolio</title>
+  <title>林佩怡 實驗室團隊 | 大仁科技大學</title>
   <style>
     :root {
       --primary: #1e3a5f;
@@ -15,25 +15,21 @@
       --text-muted: #64748b;
       --border: #e2e8f0;
     }
-
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
     }
-
     html {
       scroll-behavior: smooth;
       scroll-padding-top: 72px;
     }
-
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif;
       color: var(--text-main);
       line-height: 1.7;
       background-color: var(--bg-white);
     }
-
     /* 導覽列 */
     header {
       position: sticky;
@@ -43,7 +39,6 @@
       backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--border);
     }
-
     .nav-container {
       max-width: 1100px;
       margin: 0 auto;
@@ -53,7 +48,6 @@
       align-items: center;
       justify-content: space-between;
     }
-
     .site-brand {
       font-size: 1.2rem;
       font-weight: 700;
@@ -61,13 +55,11 @@
       text-decoration: none;
       letter-spacing: 0.3px;
     }
-
     nav ul {
       list-style: none;
       display: flex;
       gap: 20px;
     }
-
     nav a {
       text-decoration: none;
       color: var(--text-main);
@@ -77,13 +69,11 @@
       border-bottom: 2px solid transparent;
       transition: color 0.2s, border-color 0.2s;
     }
-
     nav a:hover,
     nav a.active {
       color: var(--primary);
       border-bottom-color: var(--primary);
     }
-
     .menu-toggle {
       display: none;
       background: none;
@@ -94,21 +84,17 @@
       cursor: pointer;
       color: var(--primary);
     }
-
     /* 區塊共用樣式 */
     section {
       padding: 64px 20px;
     }
-
     section:nth-of-type(even) {
       background-color: var(--bg-soft);
     }
-
     .container {
       max-width: 1040px;
       margin: 0 auto;
     }
-
     .section-title {
       font-size: 1.75rem;
       color: var(--primary);
@@ -117,67 +103,56 @@
       border-bottom: 2px solid var(--primary);
       display: inline-block;
     }
-
     .section-subtitle {
       color: var(--text-muted);
       margin-bottom: 32px;
       font-size: 0.98rem;
     }
-
     /* Home 區塊 */
     .hero {
       background: linear-gradient(135deg, #1e3a5f 0%, #2b548a 100%);
       color: #ffffff;
       padding: 80px 20px;
     }
-
     .hero h1 {
       font-size: 2.2rem;
       margin-bottom: 16px;
     }
-
     .hero p {
       max-width: 760px;
       font-size: 1.08rem;
       opacity: 0.92;
       margin-bottom: 28px;
     }
-
     .news-box {
       background: rgba(255, 255, 255, 0.12);
       border: 1px solid rgba(255, 255, 255, 0.22);
       border-radius: 10px;
       padding: 20px 24px;
     }
-
     .news-box h3 {
       font-size: 1.05rem;
       margin-bottom: 10px;
       color: #e2e8f0;
     }
-
     .news-list {
       list-style: none;
       font-size: 0.95rem;
     }
-
     .news-list li {
       padding: 4px 0;
     }
-
     .news-date {
       font-weight: 600;
       margin-right: 10px;
       color: #93c5fd;
     }
-
     /* 卡片網格 */
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
       gap: 22px;
     }
-
     .card {
       background: var(--bg-white);
       border: 1px solid var(--border);
@@ -185,18 +160,15 @@
       padding: 22px;
       box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
     }
-
     .card h3 {
       font-size: 1.15rem;
       color: var(--primary);
       margin-bottom: 8px;
     }
-
     .card p {
       font-size: 0.95rem;
       color: var(--text-main);
     }
-
     .tag {
       display: inline-block;
       margin-top: 12px;
@@ -208,18 +180,15 @@
       border-radius: 999px;
       font-weight: 500;
     }
-
     /* Publications 列表 */
     .pub-year {
       font-size: 1.25rem;
       color: var(--primary);
       margin: 24px 0 12px;
     }
-
     .pub-list {
       list-style: none;
     }
-
     .pub-item {
       background: var(--bg-white);
       border-left: 4px solid var(--primary);
@@ -230,24 +199,20 @@
       margin-bottom: 14px;
       border-radius: 0 8px 8px 0;
     }
-
     .pub-title {
       font-weight: 600;
       font-size: 1.02rem;
     }
-
     .pub-authors {
       font-size: 0.92rem;
       color: var(--text-muted);
       margin: 4px 0;
     }
-
     .pub-venue {
       font-size: 0.92rem;
       font-style: italic;
       color: var(--accent);
     }
-
     .btn-link {
       display: inline-block;
       margin-top: 8px;
@@ -259,19 +224,16 @@
       padding: 2px 10px;
       border-radius: 5px;
     }
-
     .btn-link:hover {
       background: var(--primary);
       color: #fff;
     }
-
     /* Members 區塊 */
     .member-group-title {
       font-size: 1.2rem;
       color: var(--primary);
       margin: 26px 0 14px;
     }
-
     .member-card {
       display: flex;
       gap: 16px;
@@ -281,7 +243,6 @@
       border-radius: 10px;
       padding: 18px;
     }
-
     .avatar {
       width: 68px;
       height: 68px;
@@ -296,30 +257,25 @@
       flex-shrink: 0;
       overflow: hidden;
     }
-
     .avatar img {
       width: 100%;
       height: 100%;
       object-fit: cover;
     }
-
     .member-info h4 {
       font-size: 1.08rem;
       color: var(--text-main);
     }
-
     .member-role {
       font-size: 0.88rem;
       color: var(--accent);
       font-weight: 600;
     }
-
     .member-desc {
       font-size: 0.9rem;
       color: var(--text-muted);
       margin-top: 4px;
     }
-
     /* Medias & Teaching 列表 */
     .simple-list {
       list-style: none;
@@ -327,7 +283,6 @@
       flex-direction: column;
       gap: 14px;
     }
-
     .simple-item {
       background: var(--bg-white);
       border: 1px solid var(--border);
@@ -339,7 +294,6 @@
       flex-wrap: wrap;
       gap: 12px;
     }
-
     .badge {
       font-size: 0.82rem;
       background: #f1f5f9;
@@ -348,14 +302,12 @@
       border-radius: 6px;
       font-weight: 600;
     }
-
     /* Useful-links 區塊 */
     .links-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
       gap: 16px;
     }
-
     .link-card {
       display: block;
       text-decoration: none;
@@ -365,22 +317,18 @@
       padding: 18px;
       transition: transform 0.15s, border-color 0.15s;
     }
-
     .link-card:hover {
       transform: translateY(-2px);
       border-color: var(--primary);
     }
-
     .link-card h4 {
       color: var(--primary);
       margin-bottom: 4px;
     }
-
     .link-card span {
       font-size: 0.88rem;
       color: var(--text-muted);
     }
-
     footer {
       background: #0f172a;
       color: #94a3b8;
@@ -388,12 +336,10 @@
       padding: 32px 20px;
       font-size: 0.9rem;
     }
-
     @media (max-width: 820px) {
       .menu-toggle {
         display: block;
       }
-
       nav ul {
         display: none;
         flex-direction: column;
@@ -406,7 +352,6 @@
         border-bottom: 1px solid var(--border);
         gap: 12px;
       }
-
       nav ul.open {
         display: flex;
       }
@@ -414,15 +359,14 @@
   </style>
 </head>
 <body>
-
   <!-- 頂部導覽列 -->
   <header>
     <div class="nav-container">
-      <a href="#home" class="site-brand">Research Group</a>
+      <a href="#home" class="site-brand">林佩怡 實驗室團隊</a>
       <button class="menu-toggle" onclick="toggleMenu()" aria-label="開啟選單">☰</button>
       <nav>
         <ul id="nav-menu">
-          <li><a href="#home">Home</a></li>
+          <li><a href="#home" class="active">Home</a></li>
           <li><a href="#research">Research</a></li>
           <li><a href="#publications">Publications</a></li>
           <li><a href="#members">Members</a></li>
@@ -437,17 +381,17 @@
   <!-- ==================== 1. HOME ==================== -->
   <section id="home" class="hero">
     <div class="container">
-      <h1>Welcome to Our Research Group</h1>
+      <h1>林佩怡 實驗室團隊</h1>
       <p>
-        這裡是我們團隊／個人學術網頁的介紹區。你可以在此簡述研究核心目標、主要領域、實驗室理念或聯絡方式，並隨時透過 GitHub 直接更新內容。
+        本實驗室隸屬於大仁科技大學（Tajen University）（系所名稱待核對），由林佩怡老師主持。
+        網站彙整團隊核心研究方向、近年學術論文發表、成員組成與課程資訊，並透過 GitHub Pages 持續更新最新研究成果。
       </p>
-
       <!-- 最新消息區：複製 <li> 即可新增消息 -->
       <div class="news-box">
         <h3>Latest News &amp; Announcements</h3>
         <ul class="news-list">
-          <li><span class="news-date">2026.12</span>實驗室官方網站正式上線，歡迎瀏覽最新研究成果。</li>
-          <li><span class="news-date">2026.10</span>團隊最新論文獲國際學術期刊接受刊登。</li>
+          <li><span class="news-date">2026.12</span>林佩怡 實驗室團隊官方網站正式上線，歡迎瀏覽最新研究動態。</li>
+          <li><span class="news-date">2026.10</span>實驗室持續推動學術研究與產學實務計畫（最新成果與發表持續更新中）。</li>
         </ul>
       </div>
     </div>
@@ -457,29 +401,26 @@
   <section id="research">
     <div class="container">
       <h2 class="section-title">Research</h2>
-      <p class="section-subtitle">主要研究方向與執行計畫</p>
-
+      <p class="section-subtitle">主要研究方向與執行計畫（以下為待核對範本欄位，可依大仁科技大學教師歷程資料填入）</p>
       <div class="grid">
         <!-- 複製以下 <div class="card"> 區塊即可新增研究主題 -->
         <div class="card">
-          <h3>研究方向一：核心主題名稱</h3>
-          <p>簡要說明此研究領域解決的問題、研究方法以及預期應用價值。</p>
-          <span class="tag">Topic A</span>
+          <h3>研究方向一：核心專業領域研究（待核對）</h3>
+          <p>請填入林佩怡老師於大仁科技大學教師歷程系統所列之主要專長領域，說明研究問題、實驗設計與分析方法。</p>
+          <span class="tag">Core Research</span>
           <span class="tag">Methodology</span>
         </div>
-
         <div class="card">
-          <h3>研究方向二：跨領域整合應用</h3>
-          <p>簡要說明此計畫的合作方向、實驗設計或系統開發重點。</p>
-          <span class="tag">Topic B</span>
-          <span class="tag">Application</span>
+          <h3>研究方向二：跨領域實務與產學應用（待核對）</h3>
+          <p>請填入產學合作計畫或跨領域整合方向，說明實務評估指標、系統應用與預期效益。</p>
+          <span class="tag">Applied Research</span>
+          <span class="tag">Collaboration</span>
         </div>
-
         <div class="card">
-          <h3>研究方向三：臨床／實務轉譯研究</h3>
-          <p>簡要說明如何將研究成果落實於實務場域或產業合作。</p>
-          <span class="tag">Topic C</span>
-          <span class="tag">Translation</span>
+          <h3>研究方向三：專題實作與學術人才培育（待核對）</h3>
+          <p>結合大專生專題研究與實驗室訓練，培養學生文獻判讀、數據分析與研討會／期刊發表能力。</p>
+          <span class="tag">Student Training</span>
+          <span class="tag">Practice</span>
         </div>
       </div>
     </div>
@@ -489,27 +430,25 @@
   <section id="publications">
     <div class="container">
       <h2 class="section-title">Publications</h2>
-      <p class="section-subtitle">期刊論文、研討會發表與專書著作</p>
-
-      <h3 class="pub-year">2026</h3>
+      <p class="section-subtitle">期刊論文、研討會發表與專書著作（以下為待填入實際著作之標準格式）</p>
+      <h3 class="pub-year">近年期刊論文（Journal Articles｜待核對明細）</h3>
       <ul class="pub-list">
         <!-- 複製以下 <li class="pub-item"> 即可新增論文 -->
         <li class="pub-item">
-          <div class="pub-title">Title of Your Recent Research Paper Published in 2026</div>
-          <div class="pub-authors">Author A, Author B, Author C*</div>
-          <div class="pub-venue">Journal Name, Vol. 12, pp. 101–115, 2026.</div>
-          <a href="#" class="btn-link" target="_blank">PDF</a>
-          <a href="#" class="btn-link" target="_blank">DOI</a>
+          <div class="pub-title">[待填入期刊論文題目，可依 Google Scholar / ORCID / 華藝線上圖書館資料貼入]</div>
+          <div class="pub-authors">林佩怡 (Pei-Yi Lin)*, 共同作者（待核對）</div>
+          <div class="pub-venue">期刊名稱 (Journal Name), 卷期與頁碼, 年份（待核對）.</div>
+          <a href="#" class="btn-link" target="_blank" rel="noopener noreferrer">PDF</a>
+          <a href="#" class="btn-link" target="_blank" rel="noopener noreferrer">DOI</a>
         </li>
       </ul>
-
-      <h3 class="pub-year">2025</h3>
+      <h3 class="pub-year">研討會論文與計畫報告（Conference Papers｜待核對明細）</h3>
       <ul class="pub-list">
         <li class="pub-item">
-          <div class="pub-title">Another Representative Conference or Journal Paper</div>
-          <div class="pub-authors">Author A, Author D*</div>
-          <div class="pub-venue">International Conference Proceedings, 2025.</div>
-          <a href="#" class="btn-link" target="_blank">DOI</a>
+          <div class="pub-title">[待填入研討會論文或產學／國科會計畫成果題目]</div>
+          <div class="pub-authors">林佩怡 (Pei-Yi Lin)*, 共同作者（待核對）</div>
+          <div class="pub-venue">研討會名稱 (Conference Proceedings), 年份（待核對）.</div>
+          <a href="#" class="btn-link" target="_blank" rel="noopener noreferrer">相關連結</a>
         </li>
       </ul>
     </div>
@@ -520,36 +459,33 @@
     <div class="container">
       <h2 class="section-title">Members</h2>
       <p class="section-subtitle">主持人與研究團隊成員</p>
-
       <h3 class="member-group-title">Principal Investigator</h3>
       <div class="grid">
-        <!-- 若有照片，可將 <div class="avatar">PI</div> 改為 <div class="avatar"><img src="photo.jpg" alt="姓名"></div> -->
+        <!-- 若有照片，可將 <div class="avatar">林</div> 改為 <div class="avatar"><img src="pi.jpg" alt="林佩怡老師"></div> -->
         <div class="member-card">
-          <div class="avatar">PI</div>
+          <div class="avatar">林</div>
           <div class="member-info">
-            <h4>計畫主持人姓名 (Name)</h4>
-            <div class="member-role">Principal Investigator / Professor</div>
-            <div class="member-desc">專長：研究領域關鍵字｜Email: example@university.edu.tw</div>
+            <h4>林佩怡 老師 (Pei-Yi Lin)</h4>
+            <div class="member-role">計畫主持人 / 大仁科技大學（系所與職稱待核對）</div>
+            <div class="member-desc">服務單位：大仁科技大學 (Tajen University)｜專長：（待核對教師專長關鍵字）｜Email: （待確認帳號）@tajen.edu.tw</div>
           </div>
         </div>
       </div>
-
       <h3 class="member-group-title">Team Members &amp; Students</h3>
       <div class="grid">
         <!-- 複製以下 <div class="member-card"> 即可新增成員 -->
         <div class="member-card">
           <div class="avatar">M1</div>
           <div class="member-info">
-            <h4>成員姓名 A</h4>
+            <h4>成員姓名 A（待填入）</h4>
             <div class="member-role">研究生 / 研究助理</div>
             <div class="member-desc">研究主題：負責專案或論文方向簡介</div>
           </div>
         </div>
-
         <div class="member-card">
           <div class="avatar">U1</div>
           <div class="member-info">
-            <h4>成員姓名 B</h4>
+            <h4>成員姓名 B（待填入）</h4>
             <div class="member-role">大專生專題生</div>
             <div class="member-desc">研究主題：專題研究方向簡介</div>
           </div>
@@ -563,29 +499,27 @@
     <div class="container">
       <h2 class="section-title">Medias</h2>
       <p class="section-subtitle">媒體報導、專訪與活動花絮</p>
-
       <ul class="simple-list">
         <!-- 複製以下 <li class="simple-item"> 即可新增媒體或活動紀錄 -->
         <li class="simple-item">
           <div>
             <span class="badge">2026-11</span>
-            <strong style="margin-left: 8px;">媒體專訪或研討會演講標題</strong>
+            <strong style="margin-left: 8px;">學術研討會發表或媒體專訪標題（待填入）</strong>
             <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 4px;">
               簡短補充報導來源、活動地點或受訪主題說明。
             </p>
           </div>
-          <a href="#" class="btn-link" target="_blank">查看詳情</a>
+          <a href="#" class="btn-link" target="_blank" rel="noopener noreferrer">查看詳情</a>
         </li>
-
         <li class="simple-item">
           <div>
             <span class="badge">2026-09</span>
-            <strong style="margin-left: 8px;">學術交流或公開活動紀錄</strong>
+            <strong style="margin-left: 8px;">實驗室學術交流或公開活動紀錄（待填入）</strong>
             <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 4px;">
               簡短補充活動內容與成果照片連結。
             </p>
           </div>
-          <a href="#" class="btn-link" target="_blank">相關連結</a>
+          <a href="#" class="btn-link" target="_blank" rel="noopener noreferrer">相關連結</a>
         </li>
       </ul>
     </div>
@@ -596,29 +530,27 @@
     <div class="container">
       <h2 class="section-title">Teaching</h2>
       <p class="section-subtitle">開設課程與教學資源</p>
-
       <ul class="simple-list">
         <!-- 複製以下 <li class="simple-item"> 即可新增課程 -->
         <li class="simple-item">
           <div>
             <span class="badge">115-1 學期</span>
-            <strong style="margin-left: 8px;">課程名稱一（Course Title I）</strong>
+            <strong style="margin-left: 8px;">課程名稱一（Course Title I｜待填入）</strong>
             <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 4px;">
               授課對象：大學部／研究所｜課程簡介與教學目標說明。
             </p>
           </div>
-          <a href="#" class="btn-link" target="_blank">課程大綱</a>
+          <a href="#" class="btn-link" target="_blank" rel="noopener noreferrer">課程大綱</a>
         </li>
-
         <li class="simple-item">
           <div>
             <span class="badge">114-2 學期</span>
-            <strong style="margin-left: 8px;">課程名稱二（Course Title II）</strong>
+            <strong style="margin-left: 8px;">課程名稱二（Course Title II｜待填入）</strong>
             <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 4px;">
               授課對象：大學部｜課程簡介與講義資源連結。
             </p>
           </div>
-          <a href="#" class="btn-link" target="_blank">講義下載</a>
+          <a href="#" class="btn-link" target="_blank" rel="noopener noreferrer">講義下載</a>
         </li>
       </ul>
     </div>
@@ -628,35 +560,31 @@
   <section id="useful-links">
     <div class="container">
       <h2 class="section-title">Useful-links</h2>
-      <p class="section-subtitle">常用學術資料庫、合作單位與工具連結</p>
-
+      <p class="section-subtitle">所屬學校、學術資料庫與工具連結</p>
       <div class="links-grid">
         <!-- 複製以下 <a class="link-card"> 即可新增外部連結 -->
-        <a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" class="link-card">
-          <h4>PubMed</h4>
-          <span>生物醫學與臨床文獻檢索資料庫</span>
+        <a href="https://www.tajen.edu.tw/" target="_blank" rel="noopener noreferrer" class="link-card">
+          <h4>大仁科技大學 Tajen University</h4>
+          <span>學校官方網站與各系所學術資訊</span>
         </a>
-
-        <a href="https://scholar.google.com/" target="_blank" class="link-card">
+        <a href="https://scholar.google.com/" target="_blank" rel="noopener noreferrer" class="link-card">
           <h4>Google Scholar</h4>
           <span>學術論文搜尋與引用追蹤</span>
         </a>
-
-        <a href="https://orcid.org/" target="_blank" class="link-card">
+        <a href="https://orcid.org/" target="_blank" rel="noopener noreferrer" class="link-card">
           <h4>ORCID</h4>
           <span>研究者學術識別碼與著作列表</span>
         </a>
-
-        <a href="https://github.com/" target="_blank" class="link-card">
-          <h4>GitHub Repository</h4>
-          <span>開源程式碼與研究資料集託管</span>
+        <a href="https://www.airitilibrary.com/" target="_blank" rel="noopener noreferrer" class="link-card">
+          <h4>華藝線上圖書館 Airiti Library</h4>
+          <span>台灣期刊論文與碩博士學位論文檢索</span>
         </a>
       </div>
     </div>
   </section>
 
   <footer>
-    <p>&copy; 2026 Research Group. All Rights Reserved. | Hosted on GitHub Pages</p>
+    <p>&copy; 2026 林佩怡 實驗室團隊 | 大仁科技大學 (Tajen University) | Hosted on GitHub Pages</p>
   </footer>
 
   <script>
@@ -668,6 +596,27 @@
     document.querySelectorAll("#nav-menu a").forEach(link => {
       link.addEventListener("click", () => {
         document.getElementById("nav-menu").classList.remove("open");
+      });
+    });
+
+    // 捲動頁面時自動切換導覽列高亮狀態
+    const sections = document.querySelectorAll("section[id]");
+    const navLinks = document.querySelectorAll("#nav-menu a");
+
+    window.addEventListener("scroll", () => {
+      let current = "";
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 90;
+        if (window.scrollY >= sectionTop) {
+          current = section.getAttribute("id");
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove("active");
+        if (link.getAttribute("href") === `#${current}`) {
+          link.classList.add("active");
+        }
       });
     });
   </script>
