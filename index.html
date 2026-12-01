@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>林佩怡 實驗室團隊 | 大仁科技大學</title>
+  <title>林佩怡 實驗室團隊 | 大仁科技大學藥學系</title>
   <style>
     :root {
       --primary: #1e3a5f;
@@ -119,9 +119,9 @@
       margin-bottom: 16px;
     }
     .hero p {
-      max-width: 760px;
-      font-size: 1.08rem;
-      opacity: 0.92;
+      max-width: 820px;
+      font-size: 1.06rem;
+      opacity: 0.94;
       margin-bottom: 28px;
     }
     .news-box {
@@ -180,7 +180,7 @@
       border-radius: 999px;
       font-weight: 500;
     }
-    /* Publications 列表 */
+    /* Publications & Patents 列表 */
     .pub-year {
       font-size: 1.25rem;
       color: var(--primary);
@@ -199,9 +199,13 @@
       margin-bottom: 14px;
       border-radius: 0 8px 8px 0;
     }
+    .pub-item.patent-item {
+      border-left-color: var(--accent);
+    }
     .pub-title {
       font-weight: 600;
       font-size: 1.02rem;
+      color: var(--text-main);
     }
     .pub-authors {
       font-size: 0.92rem;
@@ -210,8 +214,30 @@
     }
     .pub-venue {
       font-size: 0.92rem;
-      font-style: italic;
       color: var(--accent);
+      font-weight: 500;
+    }
+    .status-pill {
+      display: inline-block;
+      margin-top: 8px;
+      margin-right: 6px;
+      font-size: 0.8rem;
+      color: var(--primary);
+      background: #f1f5f9;
+      border: 1px solid var(--border);
+      padding: 2px 10px;
+      border-radius: 5px;
+      font-weight: 600;
+    }
+    .status-pill.award {
+      color: #92400e;
+      background: #fef3c7;
+      border-color: #fde68a;
+    }
+    .status-pill.patent {
+      color: #0f766e;
+      background: #ccfbf1;
+      border-color: #99f6e4;
     }
     .btn-link {
       display: inline-block;
@@ -228,20 +254,56 @@
       background: var(--primary);
       color: #fff;
     }
-    /* Members 區塊 */
+    /* Members 區塊與招募對話框 */
+    .recruit-box {
+      position: relative;
+      background: #f0fdfa;
+      border: 1px solid #99f6e4;
+      border-left: 5px solid var(--accent);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 28px;
+      box-shadow: 0 3px 10px rgba(15, 118, 110, 0.06);
+    }
+    .recruit-badge {
+      display: inline-block;
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 2px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    .recruit-box p {
+      font-size: 0.98rem;
+      color: var(--text-main);
+      line-height: 1.75;
+    }
+    .recruit-email-note {
+      display: inline-block;
+      background: #ffffff;
+      border: 1px dashed var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+      padding: 1px 8px;
+      border-radius: 6px;
+      margin-left: 4px;
+    }
     .member-group-title {
       font-size: 1.2rem;
       color: var(--primary);
-      margin: 26px 0 14px;
+      margin: 28px 0 14px;
     }
     .member-card {
       display: flex;
-      gap: 16px;
-      align-items: center;
+      gap: 18px;
+      align-items: flex-start;
       background: var(--bg-white);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 18px;
+      padding: 22px;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
     }
     .avatar {
       width: 68px;
@@ -253,7 +315,7 @@
       align-items: center;
       justify-content: center;
       font-weight: 700;
-      font-size: 1.1rem;
+      font-size: 1.2rem;
       flex-shrink: 0;
       overflow: hidden;
     }
@@ -262,19 +324,45 @@
       height: 100%;
       object-fit: cover;
     }
+    .member-info {
+      width: 100%;
+    }
     .member-info h4 {
-      font-size: 1.08rem;
+      font-size: 1.12rem;
       color: var(--text-main);
     }
     .member-role {
-      font-size: 0.88rem;
+      font-size: 0.92rem;
       color: var(--accent);
       font-weight: 600;
+      margin-top: 2px;
     }
     .member-desc {
-      font-size: 0.9rem;
+      font-size: 0.92rem;
       color: var(--text-muted);
-      margin-top: 4px;
+      margin-top: 6px;
+    }
+    .pi-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.6fr;
+      gap: 20px;
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+    .pi-block h5 {
+      font-size: 0.95rem;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+    .pi-list {
+      padding-left: 18px;
+      font-size: 0.88rem;
+      color: var(--text-main);
+      line-height: 1.65;
+    }
+    .pi-list li {
+      margin-bottom: 3px;
     }
     /* Medias & Teaching 列表 */
     .simple-list {
@@ -301,6 +389,28 @@
       padding: 4px 10px;
       border-radius: 6px;
       font-weight: 600;
+    }
+    .course-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+    }
+    .course-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      border-radius: 8px;
+      padding: 18px 20px;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+    }
+    .course-card h4 {
+      font-size: 1.08rem;
+      color: var(--primary);
+      margin-top: 6px;
+    }
+    .course-dept {
+      font-size: 0.82rem;
+      color: var(--text-muted);
     }
     /* Useful-links 區塊 */
     .links-grid {
@@ -355,6 +465,12 @@
       nav ul.open {
         display: flex;
       }
+      .member-card {
+        flex-direction: column;
+      }
+      .pi-grid {
+        grid-template-columns: 1fr;
+      }
     }
   </style>
 </head>
@@ -383,15 +499,17 @@
     <div class="container">
       <h1>林佩怡 實驗室團隊</h1>
       <p>
-        本實驗室隸屬於大仁科技大學（Tajen University）（系所名稱待核對），由林佩怡老師主持。
-        網站彙整團隊核心研究方向、近年學術論文發表、成員組成與課程資訊，並透過 GitHub Pages 持續更新最新研究成果。
+        本實驗室隸屬於大仁科技大學藥學系，由林佩怡 助理教授級專業技術人員主持（辦公室：U306｜分機：1867）。
+        研究團隊聚焦於<strong>醫院藥學、調劑學與智慧醫療藥事服務</strong>，結合臨床藥學實務、人因工程與智慧自動化技術，
+        致力於提升用藥安全、配藥精準度與臨床藥事照護品質。
       </p>
       <!-- 最新消息區：複製 <li> 即可新增消息 -->
       <div class="news-box">
         <h3>Latest News &amp; Announcements</h3>
         <ul class="news-list">
-          <li><span class="news-date">2026.12</span>林佩怡 實驗室團隊官方網站正式上線，歡迎瀏覽最新研究動態。</li>
-          <li><span class="news-date">2026.10</span>實驗室持續推動學術研究與產學實務計畫（最新成果與發表持續更新中）。</li>
+          <li><span class="news-date">2026.12</span>林佩怡 實驗室團隊官方網站正式上線，歡迎瀏覽研究方向、專利與學術發表。</li>
+          <li><span class="news-date">2024</span>研究成果獲選於日本名古屋 AmI&amp;E 2024 國際研討會進行口頭論文發表（OSCE 與人因工程應用）。</li>
+          <li><span class="news-date">2023</span>研發成果取得「科技辨識管理癌症藥品調配裝置」及「住院單一劑量調劑運送管理系統」兩項中華民國新型專利。</li>
         </ul>
       </div>
     </div>
@@ -401,54 +519,89 @@
   <section id="research">
     <div class="container">
       <h2 class="section-title">Research</h2>
-      <p class="section-subtitle">主要研究方向與執行計畫（以下為待核對範本欄位，可依大仁科技大學教師歷程資料填入）</p>
+      <p class="section-subtitle">主要研究方向與核心專業領域</p>
       <div class="grid">
-        <!-- 複製以下 <div class="card"> 區塊即可新增研究主題 -->
         <div class="card">
-          <h3>研究方向一：核心專業領域研究（待核對）</h3>
-          <p>請填入林佩怡老師於大仁科技大學教師歷程系統所列之主要專長領域，說明研究問題、實驗設計與分析方法。</p>
-          <span class="tag">Core Research</span>
-          <span class="tag">Methodology</span>
+          <h3>醫院藥學與臨床藥事照護</h3>
+          <p>結合教學醫院臨床藥師與營養專科藥師實務經驗，探討重症與特殊族群用藥安全、危害性藥品防護管理及疫情下醫療機構藥事照護模式演進。</p>
+          <span class="tag">醫院藥學</span>
+          <span class="tag">臨床藥事照護</span>
         </div>
         <div class="card">
-          <h3>研究方向二：跨領域實務與產學應用（待核對）</h3>
-          <p>請填入產學合作計畫或跨領域整合方向，說明實務評估指標、系統應用與預期效益。</p>
-          <span class="tag">Applied Research</span>
-          <span class="tag">Collaboration</span>
+          <h3>智慧調劑學與自動化配藥系統</h3>
+          <p>專注於住院單一劑量（UD）調劑運送管理、癌症化療藥品科技辨識調配，以及加護病房自動調劑藥櫃（ADC）導入設計，縮短緊急用藥傳送時效。</p>
+          <span class="tag">調劑學</span>
+          <span class="tag">自動化配藥專利</span>
         </div>
         <div class="card">
-          <h3>研究方向三：專題實作與學術人才培育（待核對）</h3>
-          <p>結合大專生專題研究與實驗室訓練，培養學生文獻判讀、數據分析與研討會／期刊發表能力。</p>
-          <span class="tag">Student Training</span>
-          <span class="tag">Practice</span>
+          <h3>智慧醫療藥事服務與人因工程</h3>
+          <p>導入人因工程視角與延展實境（Extended Reality, XR）技術於客觀結構式臨床測驗（OSCE）及藥學臨床教學，推動智慧化藥事流程創新。</p>
+          <span class="tag">智慧醫療藥事服務</span>
+          <span class="tag">人因工程與 XR</span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ==================== 3. PUBLICATIONS ==================== -->
+  <!-- ==================== 3. PUBLICATIONS & PATENTS ==================== -->
   <section id="publications">
     <div class="container">
       <h2 class="section-title">Publications</h2>
-      <p class="section-subtitle">期刊論文、研討會發表與專書著作（以下為待填入實際著作之標準格式）</p>
-      <h3 class="pub-year">近年期刊論文（Journal Articles｜待核對明細）</h3>
+      <p class="section-subtitle">研討會論文發表與中華民國專利證書</p>
+
+      <h3 class="pub-year">研討會論文 (Conference Papers)</h3>
       <ul class="pub-list">
-        <!-- 複製以下 <li class="pub-item"> 即可新增論文 -->
         <li class="pub-item">
-          <div class="pub-title">[待填入期刊論文題目，可依 Google Scholar / ORCID / 華藝線上圖書館資料貼入]</div>
-          <div class="pub-authors">林佩怡 (Pei-Yi Lin)*, 共同作者（待核對）</div>
-          <div class="pub-venue">期刊名稱 (Journal Name), 卷期與頁碼, 年份（待核對）.</div>
-          <a href="#" class="btn-link" target="_blank" rel="noopener noreferrer">PDF</a>
-          <a href="#" class="btn-link" target="_blank" rel="noopener noreferrer">DOI</a>
+          <div class="pub-title">Extended Reality into Objective Structured Clinical Examination (OSCE) with Human Factors Perspective</div>
+          <div class="pub-authors">Pei-Yi Lin (林佩怡)*</div>
+          <div class="pub-venue">AmI&amp;E 2024, Nagoya, Japan.</div>
+          <span class="status-pill">Conference Oral Presentation</span>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Changes of pharmaceutical care in medical institutions under the epidemic</div>
+          <div class="pub-authors">Pei-Yi Lin (林佩怡)*</div>
+          <div class="pub-venue">AmI&amp;E 2022, Kaohsiung, Taiwan.</div>
+          <span class="status-pill">Conference Oral Presentation</span>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">How we design and implement an Automated Dispensing Cabinet to improve the drug delivery system in an intensive care unit?</div>
+          <div class="pub-authors">Pei-Yi Lin (林佩怡)*</div>
+          <div class="pub-venue">AHFE 2022, New York, USA.</div>
+          <span class="status-pill">Conference Oral Presentation</span>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">以智慧創新手法提升前區加護病房緊急用藥傳送時效</div>
+          <div class="pub-authors">林佩怡*</div>
+          <div class="pub-venue">2021 中國工業工程學會年會暨學術研討會</div>
+          <span class="status-pill award">智慧醫療與醫務管理類最佳論文獎</span>
         </li>
       </ul>
-      <h3 class="pub-year">研討會論文與計畫報告（Conference Papers｜待核對明細）</h3>
+
+      <h3 class="pub-year">中華民國專利 (Patents)</h3>
       <ul class="pub-list">
-        <li class="pub-item">
-          <div class="pub-title">[待填入研討會論文或產學／國科會計畫成果題目]</div>
-          <div class="pub-authors">林佩怡 (Pei-Yi Lin)*, 共同作者（待核對）</div>
-          <div class="pub-venue">研討會名稱 (Conference Proceedings), 年份（待核對）.</div>
-          <a href="#" class="btn-link" target="_blank" rel="noopener noreferrer">相關連結</a>
+        <li class="pub-item patent-item">
+          <div class="pub-title">科技辨識管理癌症藥品調配裝置</div>
+          <div class="pub-authors">發明人／創作人：林佩怡</div>
+          <div class="pub-venue">中華民國專利證書 新型第M647277號（2023 年）</div>
+          <span class="status-pill patent">新型專利 M647277</span>
+        </li>
+        <li class="pub-item patent-item">
+          <div class="pub-title">住院單一劑量調劑運送管理系統</div>
+          <div class="pub-authors">發明人／創作人：林佩怡</div>
+          <div class="pub-venue">中華民國專利證書 新型第M645551號（2023 年）</div>
+          <span class="status-pill patent">新型專利 M645551</span>
+        </li>
+        <li class="pub-item patent-item">
+          <div class="pub-title">住院處方的配藥裝置及配藥方法</div>
+          <div class="pub-authors">發明人／創作人：林佩怡</div>
+          <div class="pub-venue">中華民國專利證書 發明第I765377號（2022 年）</div>
+          <span class="status-pill patent">發明專利 I765377</span>
+        </li>
+        <li class="pub-item patent-item">
+          <div class="pub-title">住院處方的配藥裝置</div>
+          <div class="pub-authors">發明人／創作人：林佩怡</div>
+          <div class="pub-venue">中華民國專利證書 新型第M608514號（2021 年）</div>
+          <span class="status-pill patent">新型專利 M608514</span>
         </li>
       </ul>
     </div>
@@ -458,36 +611,84 @@
   <section id="members">
     <div class="container">
       <h2 class="section-title">Members</h2>
-      <p class="section-subtitle">主持人與研究團隊成員</p>
-      <h3 class="member-group-title">Principal Investigator</h3>
-      <div class="grid">
-        <!-- 若有照片，可將 <div class="avatar">林</div> 改為 <div class="avatar"><img src="pi.jpg" alt="林佩怡老師"></div> -->
-        <div class="member-card">
-          <div class="avatar">林</div>
-          <div class="member-info">
-            <h4>林佩怡 老師 (Pei-Yi Lin)</h4>
-            <div class="member-role">計畫主持人 / 大仁科技大學（系所與職稱待核對）</div>
-            <div class="member-desc">服務單位：大仁科技大學 (Tajen University)｜專長：（待核對教師專長關鍵字）｜Email: （待確認帳號）@tajen.edu.tw</div>
+      <p class="section-subtitle">當前老師、團隊成員與校友</p>
+
+      <!-- 招募對話框 -->
+      <div class="recruit-box">
+        <span class="recruit-badge">實驗室招募訊息</span>
+        <p>
+          我們在招募大仁藥學系的學生，對我們實驗室參與專題和競賽有興趣<br />
+          如果想申請或取得更多資訊 請email給我們：<span class="recruit-email-note">(還沒確定要填誰的)</span>
+        </p>
+      </div>
+
+      <!-- 分類一：當前老師 -->
+      <h3 class="member-group-title">當前老師</h3>
+      <!-- 若有照片，可將 <div class="avatar">林</div> 改為 <div class="avatar"><img src="pi.jpg" alt="林佩怡老師"></div> -->
+      <div class="member-card">
+        <div class="avatar">林</div>
+        <div class="member-info">
+          <h4>林佩怡 助理教授級專業技術人員 (Pei-Yi Lin)</h4>
+          <div class="member-role">現職：大仁科技大學藥學系 助理教授級專業技術人員</div>
+          <div class="member-desc">
+            辦公室：U306｜分機：1867｜Email：peiyi1980@tajen.edu.tw<br />
+            專長：醫院藥學、調劑學、智慧醫療藥事服務
+          </div>
+
+          <div class="pi-grid">
+            <div class="pi-block">
+              <h5>學歷 (Education)</h5>
+              <ol class="pi-list">
+                <li>國立高雄科技大學管理學院博士班</li>
+                <li>高雄醫學大學藥學系碩士</li>
+              </ol>
+            </div>
+            <div class="pi-block">
+              <h5>經歷與專業資格 (Experience)</h5>
+              <ol class="pi-list">
+                <li>高雄榮民總醫院藥師</li>
+                <li>義大癌治療醫院藥劑科藥師</li>
+                <li>義大醫院藥劑部藥師</li>
+                <li>大仁科技大學藥學系兼任講師</li>
+                <li>中華民國人因工程學會會員</li>
+                <li>社團法人臺灣臨床藥學會第十六屆資訊委員會委員</li>
+                <li>社團法人臺灣臨床藥學會會員</li>
+                <li>台灣靜脈暨腸道營養學會專科藥師</li>
+                <li>國立陽明大學危害性藥品推廣教育認證研習藥師</li>
+                <li>南區教學醫院聯合訓練考官</li>
+                <li>藥學臨床指導教師</li>
+                <li>醫院藥學實習指導藥師</li>
+                <li>高雄市第一藥師公會會員</li>
+              </ol>
+            </div>
           </div>
         </div>
       </div>
-      <h3 class="member-group-title">Team Members &amp; Students</h3>
+
+      <!-- 分類二：團隊成員 -->
+      <h3 class="member-group-title">團隊成員</h3>
       <div class="grid">
-        <!-- 複製以下 <div class="member-card"> 即可新增成員 -->
+        <!-- 複製以下 <div class="member-card"> 即可新增團隊成員 -->
         <div class="member-card">
-          <div class="avatar">M1</div>
+          <div class="avatar">莊</div>
           <div class="member-info">
-            <h4>成員姓名 A（待填入）</h4>
-            <div class="member-role">研究生 / 研究助理</div>
-            <div class="member-desc">研究主題：負責專案或論文方向簡介</div>
+            <h4>莊云行</h4>
+            <div class="member-role">臨床藥學組</div>
+            <div class="member-desc">負責內容：網站維護</div>
           </div>
         </div>
+      </div>
+
+      <!-- 分類三：校友 -->
+      <h3 class="member-group-title">校友</h3>
+      <div class="grid">
+        <!-- 複製以下 <div class="member-card"> 即可新增畢業校友 -->
         <div class="member-card">
-          <div class="avatar">U1</div>
+          <div class="avatar">友</div>
           <div class="member-info">
-            <h4>成員姓名 B（待填入）</h4>
-            <div class="member-role">大專生專題生</div>
-            <div class="member-desc">研究主題：專題研究方向簡介</div>
+            <h4>畢業校友名單（持續更新中）</h4>
+            <div class="member-role">大仁科技大學藥學系</div>
+            <div class="member-desc">歷屆畢業專題生與實驗室校友資料彙整中。</div>
           </div>
         </div>
       </div>
@@ -503,23 +704,21 @@
         <!-- 複製以下 <li class="simple-item"> 即可新增媒體或活動紀錄 -->
         <li class="simple-item">
           <div>
-            <span class="badge">2026-11</span>
-            <strong style="margin-left: 8px;">學術研討會發表或媒體專訪標題（待填入）</strong>
+            <span class="badge">2024</span>
+            <strong style="margin-left: 8px;">AmI&amp;E 2024 國際學術研討會口頭論文發表（日本名古屋）</strong>
             <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 4px;">
-              簡短補充報導來源、活動地點或受訪主題說明。
+              發表主題：Extended Reality into Objective Structured Clinical Examination (OSCE) with Human Factors Perspective。
             </p>
           </div>
-          <a href="#" class="btn-link" target="_blank" rel="noopener noreferrer">查看詳情</a>
         </li>
         <li class="simple-item">
           <div>
-            <span class="badge">2026-09</span>
-            <strong style="margin-left: 8px;">實驗室學術交流或公開活動紀錄（待填入）</strong>
+            <span class="badge">2021</span>
+            <strong style="margin-left: 8px;">中國工業工程學會年會暨學術研討會 最佳論文獎</strong>
             <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 4px;">
-              簡短補充活動內容與成果照片連結。
+              以「智慧創新手法提升前區加護病房緊急用藥傳送時效」榮獲智慧醫療與醫務管理類最佳論文獎。
             </p>
           </div>
-          <a href="#" class="btn-link" target="_blank" rel="noopener noreferrer">相關連結</a>
         </li>
       </ul>
     </div>
@@ -529,30 +728,37 @@
   <section id="teaching">
     <div class="container">
       <h2 class="section-title">Teaching</h2>
-      <p class="section-subtitle">開設課程與教學資源</p>
-      <ul class="simple-list">
-        <!-- 複製以下 <li class="simple-item"> 即可新增課程 -->
-        <li class="simple-item">
-          <div>
-            <span class="badge">115-1 學期</span>
-            <strong style="margin-left: 8px;">課程名稱一（Course Title I｜待填入）</strong>
-            <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 4px;">
-              授課對象：大學部／研究所｜課程簡介與教學目標說明。
-            </p>
-          </div>
-          <a href="#" class="btn-link" target="_blank" rel="noopener noreferrer">課程大綱</a>
-        </li>
-        <li class="simple-item">
-          <div>
-            <span class="badge">114-2 學期</span>
-            <strong style="margin-left: 8px;">課程名稱二（Course Title II｜待填入）</strong>
-            <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 4px;">
-              授課對象：大學部｜課程簡介與講義資源連結。
-            </p>
-          </div>
-          <a href="#" class="btn-link" target="_blank" rel="noopener noreferrer">講義下載</a>
-        </li>
-      </ul>
+      <p class="section-subtitle">教學課程</p>
+      <div class="course-grid">
+        <div class="course-card">
+          <span class="course-dept">大仁科技大學藥學系</span>
+          <h4>專題指導</h4>
+        </div>
+        <div class="course-card">
+          <span class="course-dept">大仁科技大學藥學系</span>
+          <h4>創業競賽計劃</h4>
+        </div>
+        <div class="course-card">
+          <span class="course-dept">大仁科技大學藥學系</span>
+          <h4>調劑學實驗</h4>
+        </div>
+        <div class="course-card">
+          <span class="course-dept">大仁科技大學藥學系</span>
+          <h4>職場倫理</h4>
+        </div>
+        <div class="course-card">
+          <span class="course-dept">大仁科技大學藥學系</span>
+          <h4>臨床藥學</h4>
+        </div>
+        <div class="course-card">
+          <span class="course-dept">大仁科技大學藥學系</span>
+          <h4>醫院藥學實習</h4>
+        </div>
+        <div class="course-card">
+          <span class="course-dept">大仁科技大學藥學系</span>
+          <h4>進階藥學實習</h4>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -562,18 +768,17 @@
       <h2 class="section-title">Useful-links</h2>
       <p class="section-subtitle">所屬學校、學術資料庫與工具連結</p>
       <div class="links-grid">
-        <!-- 複製以下 <a class="link-card"> 即可新增外部連結 -->
         <a href="https://www.tajen.edu.tw/" target="_blank" rel="noopener noreferrer" class="link-card">
           <h4>大仁科技大學 Tajen University</h4>
-          <span>學校官方網站與各系所學術資訊</span>
+          <span>學校官方網站與藥學系學術資訊</span>
+        </a>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener noreferrer" class="link-card">
+          <h4>PubMed</h4>
+          <span>生物醫學與臨床藥學文獻檢索資料庫</span>
         </a>
         <a href="https://scholar.google.com/" target="_blank" rel="noopener noreferrer" class="link-card">
           <h4>Google Scholar</h4>
           <span>學術論文搜尋與引用追蹤</span>
-        </a>
-        <a href="https://orcid.org/" target="_blank" rel="noopener noreferrer" class="link-card">
-          <h4>ORCID</h4>
-          <span>研究者學術識別碼與著作列表</span>
         </a>
         <a href="https://www.airitilibrary.com/" target="_blank" rel="noopener noreferrer" class="link-card">
           <h4>華藝線上圖書館 Airiti Library</h4>
@@ -584,7 +789,7 @@
   </section>
 
   <footer>
-    <p>&copy; 2026 林佩怡 實驗室團隊 | 大仁科技大學 (Tajen University) | Hosted on GitHub Pages</p>
+    <p>&copy; 2026 林佩怡 實驗室團隊 | 大仁科技大學藥學系 (Department of Pharmacy, Tajen University) | Hosted on GitHub Pages</p>
   </footer>
 
   <script>
